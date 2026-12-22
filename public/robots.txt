@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://creatine-water-calculator.vercel.app/sitemap.xml

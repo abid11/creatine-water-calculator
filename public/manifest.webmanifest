@@ -1,0 +1,17 @@
+{
+  "name": "Creatine Water Calculator",
+  "short_name": "Creatine Water",
+  "description": "Estimate daily water intake with creatine based on bodyweight, dose, phase, activity, climate, and sweat level.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7FAFC",
+  "theme_color": "#0F5C73",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

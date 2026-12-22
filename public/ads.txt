@@ -1,0 +1,4 @@
+# Google AdSense ads.txt placeholder
+# No publisher account is configured yet.
+# After approval, replace these comments with your official line from Google AdSense:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

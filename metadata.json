@@ -1,0 +1,6 @@
+{
+  "name": "Creatine Water Calculator",
+  "description": "Free client-side calculator to estimate daily water intake with creatine by bodyweight, dose, loading or maintenance phase, activity, climate, workout duration, and sweat level.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
