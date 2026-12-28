@@ -8,8 +8,8 @@ export const POSTS_PART_2: BlogPost[] = [
     description:
       'How pre-, intra-, and post-workout fluid pacing supports strength, bar speed, and recovery when supplementing with creatine.',
     category: 'Training & performance',
-    publishedDate: '2026-03-19',
-    updatedDate: '2026-12-10',
+    publishedDate: '2026-12-25',
+    updatedDate: '2026-12-28',
     readingTime: '6 min read',
     summary:
       'Even mild dehydration can blunt rep quality and focus. Here is how to structure water around heavy lifting sessions.',
@@ -67,8 +67,8 @@ export const POSTS_PART_2: BlogPost[] = [
     description:
       'Can you take creatine during summer heat or humid workouts? Review the research on thermoregulation, sweat loss, and safe fluid pacing.',
     category: 'Training & performance',
-    publishedDate: '2026-04-08',
-    updatedDate: '2026-12-10',
+    publishedDate: '2026-12-25',
+    updatedDate: '2026-12-28',
     readingTime: '6 min read',
     summary:
       'Evidence-aligned guidance on adjusting daily water, electrolytes, and creatine dosing when training in heat and humidity.',
@@ -126,8 +126,8 @@ export const POSTS_PART_2: BlogPost[] = [
     description:
       'Starting creatine for the first time? Learn which form to pick, how much to take, how much water to drink, and what to expect in week 1 to week 4.',
     category: 'Hydration basics',
-    publishedDate: '2026-04-27',
-    updatedDate: '2026-12-10',
+    publishedDate: '2026-12-26',
+    updatedDate: '2026-12-28',
     readingTime: '7 min read',
     summary:
       'A practical, hype-free roadmap covering your first 30 days on creatine monohydrate, including mixing and daily hydration.',
@@ -190,8 +190,8 @@ export const POSTS_PART_2: BlogPost[] = [
     description:
       'Quick reference table showing estimated daily water intake from 50 kg (110 lb) to 120 kg (265 lb) taking 3–5 g of creatine daily.',
     category: 'Reference charts',
-    publishedDate: '2026-05-15',
-    updatedDate: '2026-12-10',
+    publishedDate: '2026-12-27',
+    updatedDate: '2026-12-28',
     readingTime: '5 min read',
     summary:
       'A printable reference table in liters, milliliters, US fl oz, and 500 mL bottles across common bodyweights.',
@@ -247,8 +247,8 @@ export const POSTS_PART_2: BlogPost[] = [
     description:
       'Separating real sports nutrition facts from gym rumors about creatine dehydration, gallons of water, cramping, caffeine, and kidney stress.',
     category: 'Research & myths',
-    publishedDate: '2026-06-03',
-    updatedDate: '2026-12-10',
+    publishedDate: '2026-12-28',
+    updatedDate: '2026-12-28',
     readingTime: '6 min read',
     summary:
       'Clearing up the six most repeated hydration myths around creatine so you can stay safely hydrated without extremes.',

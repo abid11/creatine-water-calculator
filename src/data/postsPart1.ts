@@ -8,8 +8,8 @@ export const POSTS_PART_1: BlogPost[] = [
     description:
       'Learn how much water to mix with each 5 g creatine serving (~240–350 mL) and how to estimate your full daily water intake by bodyweight and training.',
     category: 'Hydration basics',
-    publishedDate: '2026-01-12',
-    updatedDate: '2026-12-10',
+    publishedDate: '2026-12-22',
+    updatedDate: '2026-12-28',
     readingTime: '6 min read',
     summary:
       'A clear breakdown of per-serving mixing water versus total daily fluid needs when taking creatine monohydrate.',
@@ -81,8 +81,8 @@ export const POSTS_PART_1: BlogPost[] = [
     description:
       'Planning a 5–7 day creatine loading phase? See how to split ~20 g/day into 4 servings, space water intake, and reduce stomach discomfort.',
     category: 'Dosing & phases',
-    publishedDate: '2026-01-24',
-    updatedDate: '2026-12-10',
+    publishedDate: '2026-12-22',
+    updatedDate: '2026-12-28',
     readingTime: '6 min read',
     summary:
       'How to pace fluids across four spaced servings during a temporary loading phase—and why loading is completely optional.',
@@ -142,8 +142,8 @@ export const POSTS_PART_1: BlogPost[] = [
     description:
       'Compare 3 g vs 5 g daily creatine maintenance doses by bodyweight, muscle mass, diet, and how each affects your water intake.',
     category: 'Dosing & phases',
-    publishedDate: '2026-02-05',
-    updatedDate: '2026-12-10',
+    publishedDate: '2026-12-23',
+    updatedDate: '2026-12-28',
     readingTime: '5 min read',
     summary:
       'Most labels recommend 3–5 g/day for maintenance. Here is how bodyweight, diet, and comfort influence where you land.',
@@ -197,8 +197,8 @@ export const POSTS_PART_1: BlogPost[] = [
     description:
       'Find out whether taking creatine before, after, or away from workouts matters—and how to tie it to a consistent daily water habit.',
     category: 'Routine & timing',
-    publishedDate: '2026-02-18',
-    updatedDate: '2026-12-10',
+    publishedDate: '2026-12-23',
+    updatedDate: '2026-12-28',
     readingTime: '5 min read',
     summary:
       'Consistency beats strict timing windows. Here is how to match your creatine glass to meals, training, and rest days.',
@@ -257,8 +257,8 @@ export const POSTS_PART_1: BlogPost[] = [
     description:
       'Understand the difference between intracellular muscle hydration and stomach bloating on creatine, plus simple fixes that actually work.',
     category: 'Troubleshooting',
-    publishedDate: '2026-03-04',
-    updatedDate: '2026-12-10',
+    publishedDate: '2026-12-24',
+    updatedDate: '2026-12-28',
     readingTime: '6 min read',
     summary:
       'Most creatine “bloat” complaints come down to dose size, dissolving quality, or confusing muscle fullness with fat gain.',

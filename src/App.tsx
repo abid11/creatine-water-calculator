@@ -21,6 +21,7 @@ function normalizePath(rawPath: string): string {
 }
 
 function readStoredConsent(): ConsentChoice | null {
+  if (typeof window === 'undefined') return null;
   try {
     const val = window.localStorage.getItem(CONSENT_STORAGE_KEY);
     if (val === 'accepted' || val === 'declined') return val;
@@ -217,8 +218,8 @@ function buildRouteMeta(path: string): RouteMeta {
   };
 }
 
-export default function App() {
-  const [currentPath, setCurrentPath] = useState<string>(() => normalizePath(window.location.pathname));
+export default function App({ initialPath }: { initialPath?: string } = {}) {
+  const [currentPath, setCurrentPath] = useState<string>(() => normalizePath(initialPath ?? (typeof window !== 'undefined' ? window.location.pathname : '/')));
   const [consent, setConsent] = useState<ConsentChoice | null>(() => readStoredConsent());
   const [showConsentBanner, setShowConsentBanner] = useState<boolean>(() => readStoredConsent() === null);
 
